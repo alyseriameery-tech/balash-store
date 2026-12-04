@@ -17,11 +17,11 @@
     "developer": "إدارة متجر بلاش",
     "category": "puzzle",
     "categoryName": "ألغاز",
-    "version": "1.2.2",
+    "version": "1.3.0",
     "size": "183 MB",
     "icon": "icons/magnet3d_1795638060281.jpg",
     "description": "لعبة ألغاز مغناطيسية ثلاثية الأبعاد! استخدم قوى الجذب والتنافر لحل المراحل وتجاوز التحديات الذكية. كل ألف مرحلة تربح 1000$🤑",
-    "telegramStartParam": "msg_15",
+    "telegramStartParam": "msg_16",
     "screenshots": [
       "screenshots/magnet3d_1795733866057.jpg",
       "screenshots/magnet3d_1795733869197.jpg",
